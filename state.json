@@ -2,147 +2,147 @@
   "movies": [
     {
       "rank": 1,
-      "title": "Guarding Stars",
+      "title": "Flight Risk",
       "category": "Films",
       "weeks": "1",
-      "week": "2026-11-22"
+      "week": "2026-11-29"
     },
     {
       "rank": 2,
-      "title": "Heartland",
+      "title": "Guarding Stars",
       "category": "Films",
       "weeks": "2",
-      "week": "2026-11-22"
+      "week": "2026-11-29"
     },
     {
       "rank": 3,
-      "title": "Russell Brand: Open Secret",
+      "title": "All for Christmas",
       "category": "Films",
-      "weeks": "2",
-      "week": "2026-11-22"
+      "weeks": "1",
+      "week": "2026-11-29"
     },
     {
       "rank": 4,
       "title": "Steps",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-11-22"
+      "weeks": "2",
+      "week": "2026-11-29"
     },
     {
       "rank": 5,
       "title": "Dr. Seuss' The Grinch",
       "category": "Films",
-      "weeks": "24",
-      "week": "2026-11-22"
+      "weeks": "25",
+      "week": "2026-11-29"
     },
     {
       "rank": 6,
-      "title": "The Christmas Switch",
+      "title": "The Mosquito Bowl",
       "category": "Films",
-      "weeks": "2",
-      "week": "2026-11-22"
+      "weeks": "1",
+      "week": "2026-11-29"
     },
     {
       "rank": 7,
-      "title": "Never Surrender",
+      "title": "Rob Lowe: The Outsider",
       "category": "Films",
-      "weeks": "2",
-      "week": "2026-11-22"
+      "weeks": "1",
+      "week": "2026-11-29"
     },
     {
       "rank": 8,
-      "title": "Christmas On The Ranch",
+      "title": "Drishyam: The Conclusion",
       "category": "Films",
       "weeks": "1",
-      "week": "2026-11-22"
+      "week": "2026-11-29"
     },
     {
       "rank": 9,
-      "title": "The Boss Baby: Family Business",
+      "title": "The Hunchback, Soul of Paris",
       "category": "Films",
-      "weeks": "3",
-      "week": "2026-11-22"
+      "weeks": "1",
+      "week": "2026-11-29"
     },
     {
       "rank": 10,
-      "title": "The Unthinkable Daughter",
+      "title": "Primetime Preacher$",
       "category": "Films",
-      "weeks": "2",
-      "week": "2026-11-22"
+      "weeks": "1",
+      "week": "2026-11-29"
     }
   ],
   "tv": [
     {
       "rank": 1,
-      "title": "The Body",
+      "title": "The Trials of Karen Read",
       "category": "TV",
-      "weeks": "2",
-      "week": "2026-11-22"
+      "weeks": "1",
+      "week": "2026-11-29"
     },
     {
       "rank": 2,
-      "title": "Black Doves",
+      "title": "From",
       "category": "TV",
-      "weeks": "3",
-      "week": "2026-11-22"
+      "weeks": "1",
+      "week": "2026-11-29"
     },
     {
       "rank": 3,
-      "title": "The Law of Beasts",
+      "title": "Nate Bargatze: Good For Nathan",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-22"
+      "week": "2026-11-29"
     },
     {
       "rank": 4,
-      "title": "Raw",
+      "title": "The Body",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-11-22"
+      "weeks": "3",
+      "week": "2026-11-29"
     },
     {
       "rank": 5,
-      "title": "WWE SmackDown",
+      "title": "WWE Survivor Series",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-22"
+      "week": "2026-11-29"
     },
     {
       "rank": 6,
-      "title": "The Empress",
+      "title": "Salish's 12 Games of Christmas",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-22"
+      "week": "2026-11-29"
     },
     {
       "rank": 7,
-      "title": "Taken: Natalee Holloway",
+      "title": "Danny Go!",
       "category": "TV",
-      "weeks": "3",
-      "week": "2026-11-22"
+      "weeks": "1",
+      "week": "2026-11-29"
     },
     {
       "rank": 8,
-      "title": "Cunk on Cinema",
+      "title": "Raw",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-22"
+      "week": "2026-11-29"
     },
     {
       "rank": 9,
-      "title": "Mike Ward: Modest",
+      "title": "The Altruists",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-22"
+      "week": "2026-11-29"
     },
     {
       "rank": 10,
-      "title": "Nobody Wants This",
+      "title": "Mark Rober's CrunchLabs",
       "category": "TV",
-      "weeks": "5",
-      "week": "2026-11-22"
+      "weeks": "1",
+      "week": "2026-11-29"
     }
   ],
-  "week": "2026-11-22",
-  "fetched_at": "2026-11-24T23:24:13.621285+00:00"
+  "week": "2026-11-29",
+  "fetched_at": "2026-12-02T12:17:04.675658+00:00"
 }
