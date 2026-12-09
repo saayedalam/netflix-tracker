@@ -2,147 +2,147 @@
   "movies": [
     {
       "rank": 1,
-      "title": "Flight Risk",
+      "title": "In a Holidaze",
       "category": "Films",
       "weeks": "1",
-      "week": "2026-11-29"
+      "week": "2026-12-06"
     },
     {
       "rank": 2,
-      "title": "Guarding Stars",
+      "title": "Dr. Seuss' The Grinch",
       "category": "Films",
-      "weeks": "2",
-      "week": "2026-11-29"
+      "weeks": "26",
+      "week": "2026-12-06"
     },
     {
       "rank": 3,
-      "title": "All for Christmas",
+      "title": "Flight Risk",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-11-29"
+      "weeks": "2",
+      "week": "2026-12-06"
     },
     {
       "rank": 4,
-      "title": "Steps",
+      "title": "All for Christmas",
       "category": "Films",
       "weeks": "2",
-      "week": "2026-11-29"
+      "week": "2026-12-06"
     },
     {
       "rank": 5,
-      "title": "Dr. Seuss' The Grinch",
+      "title": "Mission: Impossible - The Final Reckoning",
       "category": "Films",
-      "weeks": "25",
-      "week": "2026-11-29"
+      "weeks": "1",
+      "week": "2026-12-06"
     },
     {
       "rank": 6,
-      "title": "The Mosquito Bowl",
+      "title": "Guarding Stars",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-11-29"
+      "weeks": "3",
+      "week": "2026-12-06"
     },
     {
       "rank": 7,
-      "title": "Rob Lowe: The Outsider",
+      "title": "The Mosquito Bowl",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-11-29"
+      "weeks": "2",
+      "week": "2026-12-06"
     },
     {
       "rank": 8,
-      "title": "Drishyam: The Conclusion",
+      "title": "Steps",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-11-29"
+      "weeks": "3",
+      "week": "2026-12-06"
     },
     {
       "rank": 9,
-      "title": "The Hunchback, Soul of Paris",
+      "title": "Panama",
       "category": "Films",
       "weeks": "1",
-      "week": "2026-11-29"
+      "week": "2026-12-06"
     },
     {
       "rank": 10,
-      "title": "Primetime Preacher$",
+      "title": "The Hunchback, Soul of Paris",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-11-29"
+      "weeks": "2",
+      "week": "2026-12-06"
     }
   ],
   "tv": [
     {
       "rank": 1,
-      "title": "The Trials of Karen Read",
+      "title": "Trinity",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-29"
+      "week": "2026-12-06"
     },
     {
       "rank": 2,
-      "title": "From",
+      "title": "The Trials of Karen Read",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-11-29"
+      "weeks": "2",
+      "week": "2026-12-06"
     },
     {
       "rank": 3,
-      "title": "Nate Bargatze: Good For Nathan",
+      "title": "Pride and Prejudice",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-29"
+      "week": "2026-12-06"
     },
     {
       "rank": 4,
-      "title": "The Body",
+      "title": "Salish's 12 Games of Christmas",
       "category": "TV",
-      "weeks": "3",
-      "week": "2026-11-29"
+      "weeks": "2",
+      "week": "2026-12-06"
     },
     {
       "rank": 5,
-      "title": "WWE Survivor Series",
+      "title": "From",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-11-29"
+      "weeks": "2",
+      "week": "2026-12-06"
     },
     {
       "rank": 6,
-      "title": "Salish's 12 Games of Christmas",
+      "title": "Selling Sunset",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-29"
+      "week": "2026-12-06"
     },
     {
       "rank": 7,
-      "title": "Danny Go!",
+      "title": "World War II: Behind Enemy Lines",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-29"
+      "week": "2026-12-06"
     },
     {
       "rank": 8,
-      "title": "Raw",
+      "title": "From",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-11-29"
+      "week": "2026-12-06"
     },
     {
       "rank": 9,
-      "title": "The Altruists",
+      "title": "Danny Go!",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-11-29"
+      "weeks": "2",
+      "week": "2026-12-06"
     },
     {
       "rank": 10,
-      "title": "Mark Rober's CrunchLabs",
+      "title": "The Body",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-11-29"
+      "weeks": "4",
+      "week": "2026-12-06"
     }
   ],
-  "week": "2026-11-29",
-  "fetched_at": "2026-12-02T12:17:04.675658+00:00"
+  "week": "2026-12-06",
+  "fetched_at": "2026-12-09T00:33:27.652035+00:00"
 }
