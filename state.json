@@ -2,147 +2,147 @@
   "movies": [
     {
       "rank": 1,
-      "title": "In a Holidaze",
+      "title": "Bad Day",
       "category": "Films",
       "weeks": "1",
-      "week": "2026-12-06"
+      "week": "2026-12-13"
     },
     {
       "rank": 2,
-      "title": "Dr. Seuss' The Grinch",
+      "title": "Roofman",
       "category": "Films",
-      "weeks": "26",
-      "week": "2026-12-06"
+      "weeks": "1",
+      "week": "2026-12-13"
     },
     {
       "rank": 3,
-      "title": "Flight Risk",
+      "title": "In a Holidaze",
       "category": "Films",
       "weeks": "2",
-      "week": "2026-12-06"
+      "week": "2026-12-13"
     },
     {
       "rank": 4,
-      "title": "All for Christmas",
+      "title": "Dr. Seuss' The Grinch",
       "category": "Films",
-      "weeks": "2",
-      "week": "2026-12-06"
+      "weeks": "27",
+      "week": "2026-12-13"
     },
     {
       "rank": 5,
       "title": "Mission: Impossible - The Final Reckoning",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-12-06"
+      "weeks": "2",
+      "week": "2026-12-13"
     },
     {
       "rank": 6,
-      "title": "Guarding Stars",
+      "title": "Daddy's Home 2",
       "category": "Films",
-      "weeks": "3",
-      "week": "2026-12-06"
+      "weeks": "6",
+      "week": "2026-12-13"
     },
     {
       "rank": 7,
-      "title": "The Mosquito Bowl",
+      "title": "Last Holiday",
       "category": "Films",
       "weeks": "2",
-      "week": "2026-12-06"
+      "week": "2026-12-13"
     },
     {
       "rank": 8,
-      "title": "Steps",
+      "title": "The Secret Life of Pets 2",
       "category": "Films",
-      "weeks": "3",
-      "week": "2026-12-06"
+      "weeks": "5",
+      "week": "2026-12-13"
     },
     {
       "rank": 9,
-      "title": "Panama",
+      "title": "Guarding Stars",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-12-06"
+      "weeks": "4",
+      "week": "2026-12-13"
     },
     {
       "rank": 10,
-      "title": "The Hunchback, Soul of Paris",
+      "title": "Edge of Winter",
       "category": "Films",
-      "weeks": "2",
-      "week": "2026-12-06"
+      "weeks": "1",
+      "week": "2026-12-13"
     }
   ],
   "tv": [
     {
       "rank": 1,
-      "title": "Trinity",
+      "title": "The Murder of JonBenÃ©t Ramsey",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-12-06"
+      "week": "2026-12-13"
     },
     {
       "rank": 2,
-      "title": "The Trials of Karen Read",
+      "title": "Selling Sunset",
       "category": "TV",
       "weeks": "2",
-      "week": "2026-12-06"
+      "week": "2026-12-13"
     },
     {
       "rank": 3,
-      "title": "Pride and Prejudice",
+      "title": "Trinity",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-12-06"
+      "weeks": "2",
+      "week": "2026-12-13"
     },
     {
       "rank": 4,
-      "title": "Salish's 12 Games of Christmas",
+      "title": "Pride and Prejudice",
       "category": "TV",
       "weeks": "2",
-      "week": "2026-12-06"
+      "week": "2026-12-13"
     },
     {
       "rank": 5,
-      "title": "From",
+      "title": "Gabbyâs Dollhouse: Makers and Bakers Holiday",
       "category": "TV",
-      "weeks": "2",
-      "week": "2026-12-06"
+      "weeks": "1",
+      "week": "2026-12-13"
     },
     {
       "rank": 6,
-      "title": "Selling Sunset",
+      "title": "Raw",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-12-06"
+      "week": "2026-12-13"
     },
     {
       "rank": 7,
-      "title": "World War II: Behind Enemy Lines",
+      "title": "From",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-12-06"
+      "weeks": "3",
+      "week": "2026-12-13"
     },
     {
       "rank": 8,
-      "title": "From",
+      "title": "Danny Go!",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-12-06"
+      "weeks": "3",
+      "week": "2026-12-13"
     },
     {
       "rank": 9,
-      "title": "Danny Go!",
+      "title": "From",
       "category": "TV",
       "weeks": "2",
-      "week": "2026-12-06"
+      "week": "2026-12-13"
     },
     {
       "rank": 10,
-      "title": "The Body",
+      "title": "WWE SmackDown",
       "category": "TV",
-      "weeks": "4",
-      "week": "2026-12-06"
+      "weeks": "1",
+      "week": "2026-12-13"
     }
   ],
-  "week": "2026-12-06",
-  "fetched_at": "2026-12-09T00:33:27.652035+00:00"
+  "week": "2026-12-13",
+  "fetched_at": "2026-12-16T06:54:36.408825+00:00"
 }
