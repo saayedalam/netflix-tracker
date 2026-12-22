@@ -4,71 +4,71 @@
       "rank": 1,
       "title": "Bad Day",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-12-13"
+      "weeks": "2",
+      "week": "2026-12-20"
     },
     {
       "rank": 2,
-      "title": "Roofman",
+      "title": "Give Me Some Sugah",
       "category": "Films",
       "weeks": "1",
-      "week": "2026-12-13"
+      "week": "2026-12-20"
     },
     {
       "rank": 3,
-      "title": "In a Holidaze",
+      "title": "A Deadly Affair: The Pamela Smart Story",
       "category": "Films",
-      "weeks": "2",
-      "week": "2026-12-13"
+      "weeks": "1",
+      "week": "2026-12-20"
     },
     {
       "rank": 4,
       "title": "Dr. Seuss' The Grinch",
       "category": "Films",
-      "weeks": "27",
-      "week": "2026-12-13"
+      "weeks": "28",
+      "week": "2026-12-20"
     },
     {
       "rank": 5,
-      "title": "Mission: Impossible - The Final Reckoning",
+      "title": "Roofman",
       "category": "Films",
       "weeks": "2",
-      "week": "2026-12-13"
+      "week": "2026-12-20"
     },
     {
       "rank": 6,
-      "title": "Daddy's Home 2",
+      "title": "Proxies",
       "category": "Films",
-      "weeks": "6",
-      "week": "2026-12-13"
+      "weeks": "1",
+      "week": "2026-12-20"
     },
     {
       "rank": 7,
-      "title": "Last Holiday",
+      "title": "Seraphim Falls",
       "category": "Films",
-      "weeks": "2",
-      "week": "2026-12-13"
+      "weeks": "1",
+      "week": "2026-12-20"
     },
     {
       "rank": 8,
-      "title": "The Secret Life of Pets 2",
+      "title": "In a Holidaze",
       "category": "Films",
-      "weeks": "5",
-      "week": "2026-12-13"
+      "weeks": "3",
+      "week": "2026-12-20"
     },
     {
       "rank": 9,
-      "title": "Guarding Stars",
+      "title": "Uptown Girls",
       "category": "Films",
-      "weeks": "4",
-      "week": "2026-12-13"
+      "weeks": "1",
+      "week": "2026-12-20"
     },
     {
       "rank": 10,
-      "title": "Edge of Winter",
+      "title": "Guarding Stars",
       "category": "Films",
-      "weeks": "1",
-      "week": "2026-12-13"
+      "weeks": "5",
+      "week": "2026-12-20"
     }
   ],
   "tv": [
@@ -76,73 +76,73 @@
       "rank": 1,
       "title": "The Murder of JonBenÃ©t Ramsey",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-12-13"
+      "weeks": "2",
+      "week": "2026-12-20"
     },
     {
       "rank": 2,
-      "title": "Selling Sunset",
+      "title": "Raising The Cannons",
       "category": "TV",
-      "weeks": "2",
-      "week": "2026-12-13"
+      "weeks": "1",
+      "week": "2026-12-20"
     },
     {
       "rank": 3,
       "title": "Trinity",
       "category": "TV",
-      "weeks": "2",
-      "week": "2026-12-13"
+      "weeks": "3",
+      "week": "2026-12-20"
     },
     {
       "rank": 4,
-      "title": "Pride and Prejudice",
+      "title": "Selling Sunset",
       "category": "TV",
-      "weeks": "2",
-      "week": "2026-12-13"
+      "weeks": "3",
+      "week": "2026-12-20"
     },
     {
       "rank": 5,
-      "title": "Gabbyâs Dollhouse: Makers and Bakers Holiday",
+      "title": "Pride and Prejudice",
       "category": "TV",
-      "weeks": "1",
-      "week": "2026-12-13"
+      "weeks": "3",
+      "week": "2026-12-20"
     },
     {
       "rank": 6,
       "title": "Raw",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-12-13"
+      "week": "2026-12-20"
     },
     {
       "rank": 7,
-      "title": "From",
+      "title": "Danny Go!",
       "category": "TV",
-      "weeks": "3",
-      "week": "2026-12-13"
+      "weeks": "4",
+      "week": "2026-12-20"
     },
     {
       "rank": 8,
-      "title": "Danny Go!",
-      "category": "TV",
-      "weeks": "3",
-      "week": "2026-12-13"
-    },
-    {
-      "rank": 9,
-      "title": "From",
-      "category": "TV",
-      "weeks": "2",
-      "week": "2026-12-13"
-    },
-    {
-      "rank": 10,
       "title": "WWE SmackDown",
       "category": "TV",
       "weeks": "1",
-      "week": "2026-12-13"
+      "week": "2026-12-20"
+    },
+    {
+      "rank": 9,
+      "title": "WWE Raw: John Cena Classic",
+      "category": "TV",
+      "weeks": "1",
+      "week": "2026-12-20"
+    },
+    {
+      "rank": 10,
+      "title": "From",
+      "category": "TV",
+      "weeks": "4",
+      "week": "2026-12-20"
     }
   ],
-  "week": "2026-12-13",
-  "fetched_at": "2026-12-16T06:54:36.408825+00:00"
+  "week": "2026-12-20",
+  "fetched_at": "2026-12-22T20:14:42.259026+00:00"
 }
